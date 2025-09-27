@@ -1,0 +1,144 @@
+{
+    "tests": [
+        {
+            "name": "format_user_name_default_title",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_format_user_name_default_title -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "format_user_name_custom_title", 
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_format_user_name_custom_title -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "format_user_name_with_spaces",
+            "setup": "pip install -r requirements.txt", 
+            "run": "python -m pytest test_main.py::test_format_user_name_with_spaces -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "format_user_name_empty_input",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_format_user_name_empty_input -v", 
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "format_user_name_whitespace_only",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_format_user_name_whitespace_only -v",
+            "input": "",
+            "output": "",
+            "comparison": "included", 
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "calculate_factorial_base_cases",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_calculate_factorial_base_cases -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "calculate_factorial_normal_cases",
+            "setup": "pip install -r requirements.txt", 
+            "run": "python -m pytest test_main.py::test_calculate_factorial_normal_cases -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "calculate_factorial_negative_number",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_calculate_factorial_negative_number -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "filter_and_sum_default_threshold",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_filter_and_sum_default_threshold -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "filter_and_sum_custom_threshold", 
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_filter_and_sum_custom_threshold -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "filter_and_sum_no_arguments",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_filter_and_sum_no_arguments -v",
+            "input": "",
+            "output": "",
+            "comparison": "included", 
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "filter_and_sum_all_below_threshold",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_filter_and_sum_all_below_threshold -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "filter_and_sum_mixed_types",
+            "setup": "pip install -r requirements.txt",
+            "run": "python -m pytest test_main.py::test_filter_and_sum_mixed_types -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        },
+        {
+            "name": "filter_and_sum_negative_threshold",
+            "setup": "pip install -r requirements.txt", 
+            "run": "python -m pytest test_main.py::test_filter_and_sum_negative_threshold -v",
+            "input": "",
+            "output": "",
+            "comparison": "included",
+            "timeout": 10,
+            "points": 10
+        }
+    ]
+}

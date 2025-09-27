@@ -1,0 +1,45 @@
+name: Autograding Tests
+'on':
+- push
+- repository_dispatch
+permissions:
+  checks: write
+  actions: read
+  contents: read
+jobs:
+  run-autograding-tests:
+    runs-on: ubuntu-latest
+    if: github.actor != 'github-classroom[bot]'
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.11'
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    - name: Run tests
+      run: |
+        python -m pytest test_main.py -v --tb=short
+    - name: Autograding Reporter
+      uses: classroom-resources/autograding-grading-reporter@v1
+      env:
+        FORMAT_USER_NAME_DEFAULT_TITLE_POINTS: 10
+        FORMAT_USER_NAME_CUSTOM_TITLE_POINTS: 10
+        FORMAT_USER_NAME_WITH_SPACES_POINTS: 10
+        FORMAT_USER_NAME_EMPTY_INPUT_POINTS: 10
+        FORMAT_USER_NAME_WHITESPACE_ONLY_POINTS: 10
+        CALCULATE_FACTORIAL_BASE_CASES_POINTS: 10
+        CALCULATE_FACTORIAL_NORMAL_CASES_POINTS: 10
+        CALCULATE_FACTORIAL_NEGATIVE_NUMBER_POINTS: 10
+        FILTER_AND_SUM_DEFAULT_THRESHOLD_POINTS: 10
+        FILTER_AND_SUM_CUSTOM_THRESHOLD_POINTS: 10
+        FILTER_AND_SUM_NO_ARGUMENTS_POINTS: 10
+        FILTER_AND_SUM_ALL_BELOW_THRESHOLD_POINTS: 10
+        FILTER_AND_SUM_MIXED_TYPES_POINTS: 10
+        FILTER_AND_SUM_NEGATIVE_THRESHOLD_POINTS: 10
+      with:
+        runners: format_user_name_default_title,format_user_name_custom_title,format_user_name_with_spaces,format_user_name_empty_input,format_user_name_whitespace_only,calculate_factorial_base_cases,calculate_factorial_normal_cases,calculate_factorial_negative_number,filter_and_sum_default_threshold,filter_and_sum_custom_threshold,filter_and_sum_no_arguments,filter_and_sum_all_below_threshold,filter_and_sum_mixed_types,filter_and_sum_negative_threshold
